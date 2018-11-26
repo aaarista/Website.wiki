@@ -18,3 +18,5 @@ The focus of my final project for this course is in the area of commuter habits,
 > * [Vision Zero Home Page](https://www1.nyc.gov/site/visionzero/index.page)
 > * [NYC Open Data Developer Instructionals and Snippets](https://dev.socrata.com/consumers/getting-started.html)
 > * [Citi Bike NYC Data](https://www.citibikenyc.com/system-data)
+> * [Bridge Pedestrian Counter](https://data.cityofnewyork.us/Transportation/Brooklyn-Bridge-Automated-Pedestrian-Counts-Demons/6fi9-q3ta/data)
+
