@@ -8,11 +8,12 @@ The focus of my final project for this course is in the area of commuter habits,
 ***
 
 
- ## Additional Ideas to add to Original Proposal
+ ## Additional Ideas to add to the Original Proposal
  1. Look for non-government sources of data for commuter information
  1. Research Bokeh and Ipyleaflet to include in the project presentation
- 1. Get code for bootstrap for slide presentation
- 1. Further research OData connection and use of OAuth for possible use for project
+ 1. Get the code for bootstrap for the slide presentation
+ 1. Further research OData connection and use of OAuth for possible use for the project
+ 1. Research Vision Zero website for Website Homepage and also for supporting data sources.
 
 > ## Resources for Research
 > * [Vision Zero Home Page](https://www1.nyc.gov/site/visionzero/index.page)
